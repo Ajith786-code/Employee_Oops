@@ -82,8 +82,7 @@ public class StudentMain {
 
         School school = new School();
 
-        System.out.println("===== STUDENT MANAGEMENT SYSTEM =====");
-
+        System.out.println("Student Management System - Version B");
         // Display all students
         school.displayStudents();
 
