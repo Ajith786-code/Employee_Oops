@@ -1,9 +1,2 @@
 # Java compiled files
 *.class
-
-# VS Code settings
-.vscode/
-
-# Build output
-target/
-bin/
