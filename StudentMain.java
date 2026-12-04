@@ -83,6 +83,7 @@ public class StudentMain {
         School school = new School();
 
         System.out.println("Student Management System - Version B");
+        System.out.println("Student Management System - Version A");
         // Display all students
         school.displayStudents();
 
