@@ -62,7 +62,7 @@ class CardPayment extends OnlinePayment {
     }
 }
 
-public class Main {
+public class PaymentMain {
 
     public static void main(String[] args) {
 
@@ -79,3 +79,4 @@ public class Main {
         payment.processPayment();
     }
 }
+    
