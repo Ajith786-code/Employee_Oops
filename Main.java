@@ -1,4 +1,5 @@
-public class Payment {
+
+class Payment {
 
     private double amount;
 
@@ -14,7 +15,8 @@ public class Payment {
         System.out.println("Processing payment...");
     }
 }
-public class OnlinePayment extends Payment {
+
+class OnlinePayment extends Payment {
 
     private String transactionId;
 
@@ -28,8 +30,7 @@ public class OnlinePayment extends Payment {
     }
 }
 
-//Hello
-public class UPIPayment extends OnlinePayment {
+class UPIPayment extends OnlinePayment {
 
     public UPIPayment(double amount, String transactionId) {
         super(amount, transactionId);
@@ -37,16 +38,44 @@ public class UPIPayment extends OnlinePayment {
 
     @Override
     public void processPayment() {
+
         System.out.println("UPI Payment Successful!");
         System.out.println("Amount: Rs." + getAmount());
+
         displayTransaction();
     }
 }
 
+class CardPayment extends OnlinePayment {
 
+    public CardPayment(double amount, String transactionId) {
+        super(amount, transactionId);
+    }
 
+    @Override
+    public void processPayment() {
 
+        System.out.println("Card Payment Successful!");
+        System.out.println("Amount: Rs." + getAmount());
 
-public abstract class Main {
-    
+        displayTransaction();
+    }
+}
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Payment payment;
+
+        // UPI Payment
+        payment = new UPIPayment(500, "UPI101");
+        payment.processPayment();
+
+        System.out.println("----------------------");
+
+        // Card Payment
+        payment = new CardPayment(1000, "CARD101");
+        payment.processPayment();
+    }
 }
