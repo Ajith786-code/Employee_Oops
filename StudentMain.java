@@ -92,5 +92,7 @@ public class StudentMain {
 
         // Search unavailable student
         school.searchStudent(10);
+
+        System.out.println("Student project updated!");
     }
 }
